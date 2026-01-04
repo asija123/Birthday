@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Birthday Surprise 🎉</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- SCREEN 0 : COUNTDOWN -->
+    <div class="screen active" id="screen0">
+      <h1 id="countdown">5</h1>
+      <h2 class="subtext">Creating your special moment...</h2>
+    </div>
+
+    <!-- SCREEN 1 : TEXT -->
+    <div class="screen hero-screen" id="screen1">
+      <div class="overlay"></div>
+      <div class="content">
+        <h2 class="gradient-text">
+          A cutiepie named bhavikaa💕 was born today,<br />
+          <span>26 years ago!</span>
+        </h2>
+        <button onclick="playMusic(); nextScreen(1,2)">
+          Start the Surprise
+        </button>
+      </div>
+    </div>
+
+    <!-- SCREEN 2 : CAKE -->
+    <div class="screen" id="screen2">
+      <h2 class="gradient-text">Decorate the Cake 🎂</h2>
+      <br />
+      <br />
+      <br />
+
+      <div class="cake">
+        <div class="icing"></div>
+        <div class="candle" onclick="handleCake()">
+          <div class="flame" id="flame"></div>
+        </div>
+      </div>
+
+      <button id="cakeBtn" onclick="handleCake()">🎨 Decorate</button>
+    </div>
+
+    <!-- SCREEN 3 : BALLOONS -->
+    <div class="screen" id="screen3">
+      <h2>POP The Balloon</h2>
+      <h2 id="popText" class="pop-text"></h2>
+      <div class="balloon-area" id="balloons"></div>
+    </div>
+
+    <!-- SCREEN 4 : PHOTOS -->
+    <!-- <div class="screen" id="screen4">
+      <h2 class="gradient-text">Memories 💖</h2>
+      <div class="photos">
+        <img id="one" src="img1.jpeg" />
+        <img id="one" src="img2.jpeg" />
+        <img id="one" src="img3.jpeg" />
+      </div>
+    </div> -->
+    <div class="screen" id="screen4">
+      <h2 class="gradient-text">Memories 💖</h2>
+
+      <div class="slider">
+        <div class="slides">
+          <img src="img1.jpeg" />
+          <img src="img2.jpeg" />
+          <img src="img3.jpeg" />
+          <img src="img4.jpeg" />
+        </div>
+      </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="happy-birthday-254480 (1).mp3" type="audio/mpeg" />
+    </audio>
+    <script src="script.js"></script>
+  </body>
+</html>
